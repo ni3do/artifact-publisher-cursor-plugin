@@ -25,7 +25,7 @@ Never fall back to printing Authorization headers, cookies, or raw secrets “to
 
 | Symptom | What to do |
 | --- | --- |
-| `quota_exceeded` on active artifacts | Revoke or let expire unused artifacts (`revoke_artifact`), or ask the user to manage plan at the desk/pricing page. Do not invent upgrade checkout flows. |
+| `quota_exceeded` on active artifacts | Revoke or let expire unused artifacts (`revoke_artifact`), or ask the user to manage plan at the desk. Do not invent upgrade checkout flows. |
 | `quota_exceeded` on versions | Prefer fewer updates; revoke old artifacts if appropriate. Free plan version caps apply — see error details. |
 | Rate limit / `429` | Wait for `Retry-After` if present; retry once. Do not hammer the endpoint. |
 

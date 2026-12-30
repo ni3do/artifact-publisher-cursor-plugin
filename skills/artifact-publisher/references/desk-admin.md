@@ -12,7 +12,6 @@ IDs, key plaintext, plan prices, or checkout steps.
 | MCP docs | https://artifactpublisher.com/docs/mcp/ |
 | Quickstart | https://artifactpublisher.com/docs/ |
 | Agent Skill | https://artifactpublisher.com/docs/skill/ |
-| Pricing (user opens themselves) | https://artifactpublisher.com/pricing/ |
 | Privacy | https://artifactpublisher.com/privacy/ |
 | Imprint / operator | https://artifactpublisher.com/imprint/ |
 | Support | contact@artifactpublisher.com |
